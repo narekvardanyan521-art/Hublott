@@ -1,0 +1,1467 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header1{
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    top:-10px;
+    background: white;
+}
+header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 98%;
+    border:1px solid rgba(128, 128, 128, 0.378);
+    gap:25rem;
+    height: 60px;
+}
+.logo {
+    width: 10%;
+    height: 60px;
+    background: url(logo.webp) no-repeat center / cover;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+    gap:2rem;
+}
+
+nav ul li {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+}
+.fa-heart {
+    cursor: pointer;
+}
+.box1 {
+    width: 90px;
+    height: 60px;
+    border:1px solid rgba(128, 128, 128, 0.387);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 17px;
+}
+.fa-magnifying-glass {
+    cursor: pointer;
+}
+.box2 {
+    width: 80px;
+    height: 60px;
+    border:1px solid rgba(128, 128, 128, 0.315);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 17px;
+}
+.box3 {
+    width: 44%;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:0.7rem;
+    font-family:'Courier New', Courier, monospace;
+    cursor: pointer;
+}
+
+.div1 {
+    width:20%;
+    height: 60px;
+    display:flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+ li{
+    position: relative;
+ }
+
+ li:before {
+    content: "";
+    position: absolute;
+    bottom: -3px;
+    left:0;
+    height: 1px;
+    width: 100%;
+    transition: 0.3s;
+    border-radius: 25px;
+    transform: scaleX(0);
+    background:black;
+ }
+li:hover:before {
+    transform: scaleX(1);
+}
+ main {
+    width: 100%;
+    height: 750px;
+    display: flex;
+}
+
+.box4 {
+    width: 950px;
+    height: 750px;
+    background: url(tdm.jpg) no-repeat center / cover;
+}
+
+.box5 {
+    width: 580px;
+    height: 750px;
+     background: url(background.jpg) no-repeat center / cover; 
+     display: flex;
+     justify-content: center;
+     align-items: center;
+}
+
+.div2 {
+    width: 340px;
+    height: 500px;
+    background: url(big.1jpg.png) no-repeat center / contain;
+}
+.name {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    height: 495px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.name1{ 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    height: 55px;
+}
+button {
+    width: 230px;
+    height: 60px;
+    border:1px solid black;
+    background: black;
+    color:white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:0.3rem;
+    cursor: pointer;
+}
+.but1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.fa-bag-shopping {
+    font-size: 15px;
+}
+.div3 {
+    width: 100%;
+    height: 200px;
+    background: rgba(0, 0, 0, 0.83);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:1rem;
+}
+
+.btn1 {
+    width: 300px;
+    height: 60px;
+    border:1px solid white;
+    background: white;
+    color:black;
+    display: inline-block;
+    padding: 1em 2em;
+    text-align: center;
+    color: black;
+    background: linear-gradient(to left, white 50%, grey 50%) right;
+    background-size: 200%;
+    transition: .5s ease-out;
+}
+
+
+.btn2 {
+    width: 300px;
+    height: 60px;
+    border:1px solid white;
+    display: inline-block;
+    padding: 1em 2em;
+    text-align: center;
+    color:white;
+    background: linear-gradient(to left, rgba(255, 255, 255, 0) 50%, grey 50%) right;
+    background-size: 200%;
+    transition: .5s ease-out;
+}
+.btn2:hover {
+    background-position: left;
+}
+.btn3 {
+    width: 300px;
+    height: 60px;
+    border:1px solid white;
+    display: inline-block;
+    padding: 1em 2em;
+    text-align: center;
+    color:white;
+    background: linear-gradient(to left, rgba(255, 255, 255, 0) 50%, rgba(128, 128, 128, 0.162) 50%) right;
+    background-size: 200%;
+    transition: .5s ease-out;
+}
+.btn3:hover {
+    background-position: left;
+}
+.btn1 b {
+  color:black;
+}
+
+
+.btn1:hover {
+    background-position: left;
+}
+
+.div4 {
+    width: 100%;
+    height: 760px;
+    background: rgba(0, 0, 0, 0.916);
+}
+
+.name2 {
+    width: 50%;
+    height: 120px;
+}
+
+.n3 {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    height: 120px;
+    color:white;
+    font-family: sans-serif;
+    width: 65%;
+    font-size: 39px;
+}
+
+.div5 {
+    width: 100%;
+    height:570px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition:  scale 300ms, filtr 300ms;
+}
+
+.div5:has(:hover) :not(:hover){
+    scale: (1.05);
+    opacity: 0.20;
+}
+hr {
+    width: 21px;
+    border:1px solid red;
+    position: relative;
+    left: 135px;
+    top:460px;
+}
+
+.box6 {
+    width: 300px;
+    height: 450px;
+   background: url(big.1jpg.png) no-repeat center / cover;
+   cursor: pointer;
+   transition: 1s;
+}
+
+.box6:hover {
+    transform: scale(1.05);
+  transition: 1s;
+}
+
+.box7 {
+    width: 300px;
+    height: 450px;
+    background: url(big.bang2.jgp.png) no-repeat center / contain;
+    transition: 1s;
+    cursor: pointer;
+}
+.box7:hover {
+    transform: scale(1.05);
+    transition: 1s;
+}
+.box8 {
+    width: 300px;
+    height: 450px;
+    background: url(959.jpg) no-repeat center / contain;
+    cursor: pointer;
+    transition: 1s;
+}
+.box8:hover {
+    transform: scale(1.05);
+    transition: 1s;
+}
+.box9 {
+    width: 300px;
+    height: 450px;
+    background: url(big.bang.3.jpg) no-repeat center / cover;
+    transition: 1s;
+    cursor: pointer;
+}
+
+.box9:hover {
+    transform: scale(1.05);
+    transition: 1s;
+}
+
+.box10 {
+    width: 300px;
+    height: 450px;
+    background: url(model.jpg) no-repeat center / contain;
+    transition: 1s;
+    cursor: pointer;
+}
+.box10:hover {
+    transform: scale(1.02);
+    transition: 1s;
+}
+p {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    font-family: sans-serif;
+    color:white;
+    height: 500px;
+    font-size: 14px;
+}
+
+.newdiv1 {
+    width: 100%;
+    height: 685px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.newdiv2 {
+    width: 100%;
+    height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box11 {
+    width: 390px;
+    height: 620px;
+    border:1px solid grey;
+    background: linear-gradient(to left, rgb(255, 255, 255) 50%, rgb(128, 128, 128) 50%) right;
+    background-size: 200%;
+    transition: .5s ease-out;
+    cursor: pointer;
+}
+.box11:hover {
+    background-position: left;
+}
+
+.box12 {
+    width: 390px;
+    height: 620px;
+    border:1px solid grey;
+    background: linear-gradient(to left, rgb(255, 255, 255) 50%, rgb(128, 128, 128) 50%) right;
+    background-size: 200%;
+    transition: .5s ease-out;
+    cursor: pointer;
+}
+.box12:hover {
+    background-position: left;
+}
+.box13 {
+    width: 390px;
+    height: 620px;
+    border:1px solid grey;
+    background: linear-gradient(to left, rgb(255, 255, 255) 50%, rgb(128, 128, 128) 50%) right;
+    background-size: 200%;
+    transition: .5s ease-out;
+    cursor: pointer;
+}
+.box13:hover {
+    background-position: left;
+}
+
+.box14 {
+    width: 390px;
+    height: 620px;
+    border:1px solid grey;
+    background: linear-gradient(to left, rgb(255, 255, 255) 50%, rgb(128, 128, 128) 50%) right;
+    background-size: 200%;
+    transition: .5s ease-out;
+    cursor: pointer;
+}
+.box14:hover {
+    background-position: left;
+}
+/* es arajini masna */
+.inbox1 {
+    width: 100%;
+    height: 459px;
+    background: url(dark.green.jpg) no-repeat center / contain;
+}
+
+.news1{
+   width: 90px;
+   height:25px;
+   background: rgba(255, 0, 0, 0.803);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   font-family: sans-serif;
+   color:white;
+   font-size: 12px;
+}
+
+.lider1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+}
+.lider2 {
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.divlider1 {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    height: 472px;
+}
+
+.font1 {
+    font-size: 13px;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.font2 {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    font-size: 15px;
+    height: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+ .lider3 hr {
+    position:relative;
+    right: 85px;
+    left: 170px;
+    top:505px;
+}
+
+.price1 {
+    width:100%;
+    height: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.lider4 {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    height: 110px;
+}
+.lider6 {
+    display: flex;
+    justify-content: flex-end;
+    align-items: end;
+    width: 95%;
+    height: 35px;
+}
+
+.lider7 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    right:7px;
+}
+
+
+
+/* esii erkrord massinnna dzevapoxvox */
+
+.inbox2 {
+    width: 100%;
+    height: 459px;
+    background: url(big.1jpg.png) no-repeat center / contain;
+}
+
+
+.font3 {
+    font-size: 13px;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.font4 {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    font-size: 15px;
+    height: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.price2  {
+    width:100%;
+    height: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.lider8  {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    height: 110px;
+}
+
+.lider9 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    right:7px;
+}
+
+.lider20 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+}
+
+.lider11 {
+    display: flex;
+    justify-content: flex-end;
+    align-items: end;
+    width: 95%;
+    height: 35px;
+}
+
+.news10 {
+    width: 90px;
+    height:25px;
+    background: rgba(255, 0, 0, 0.803);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    color:white;
+    font-size: 12px;
+}
+/* esi erordinna  */
+.inbox3 {
+    width: 100%;
+    height: 459px;
+    background: url(golden.jpg) no-repeat center / contain;
+}
+
+.divlider14 {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    height: 472px;
+}
+
+.font5 {
+    font-size: 13px;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.font6 {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    font-size: 15px;
+    height: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.lider16 {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    height: 110px;
+}
+.lider17 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    right:7px;
+}
+
+.lider21 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+}
+
+.price3 {
+    width:100%;
+    height: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.divlider18 {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    height: 472px;
+}
+
+.lider19 {
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* esielll 4-rdna */
+
+.lider30 {
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.inbox4 {
+    width: 100%;
+    height: 459px;
+    background: url(carbon.jpg) no-repeat center  / contain;
+}
+
+.lider25 {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    height: 110px;
+}
+
+.lider26 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    right:7px;
+}
+
+.price4 {
+    width:100%;
+    height: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.font7 {
+    font-size: 13px;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.font8 {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    font-size: 15px;
+    height: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.divlider30 {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    height: 472px;
+}
+
+.footering1 {
+    width: 100%;
+    height:700px;
+    display: flex;
+}
+.diving10 {
+    width: 1000px;
+    height: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.diving11 {
+    width: 600px;
+    height: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.indiving1 {
+    width: 735px;
+    height: 450px;
+    background: url(inbox1.jpg) no-repeat center / cover;
+}
+
+.indving2 {
+    width: 490px;
+    height: 600px;
+    background: url(inbox2.jpg) no-repeat center / cover;
+}
+
+.footering2 {
+    width: 100%;
+    height: 765px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.diving12 {
+    width: 750px;
+    height: 690px;
+    background: url(new1.jpg) no-repeat center / cover;
+}
+
+.diving13 {
+    width: 750px;
+    height: 690px;
+    border:1px solid grey;
+    background: url(new2.jpg) no-repeat center / cover;
+}
+
+.divform1 {
+    width: 505px;
+    height: 270px;
+    background: white;
+}
+
+.divform3 {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    height: 730px;
+}
+
+.word {
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 24px;
+}
+.lider32 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.word b {
+    color:black;
+}
+.item1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    height: 80px;
+}
+
+.item5  hr{
+    color:red;
+    position: relative;
+    top:-10px;
+    left: 57px;
+    width:115px;
+}
+
+.hrname {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 55%;
+    font-size: 25px;
+    font-family: sans-serif;
+}
+.hrname2 {
+    background:white;
+    color:black;   
+     background: linear-gradient(to left, rgb(255, 255, 255) 50%, rgb(128, 128, 128) 50%) right;
+    background-size: 200%;
+    transition: .5s ease-out;
+    cursor: pointer;
+}
+.hrname2:hover {
+    background-position: left;
+}
+.hrname3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:67%;
+    height: 130px;
+}
+.divform4 {
+   width: 505px;
+   height: 270px;
+   background: white;
+}
+
+.item6 {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    height: 730px;
+}
+
+.inform2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 35%;
+    height: 72px;
+    font-size: 27px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+.item7 hr {
+    position: relative;
+    top:-5px;
+left:39px;
+right:1px;
+width: 155px;
+}
+.item8 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 37%;
+    height: 43px;
+    font-size: 28px;
+    font-family: sans-serif;
+}
+
+.hil2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hil1 {
+    background: white;
+    color:black;
+    background: linear-gradient(to left, rgb(255, 255, 255) 50%, rgb(128, 128, 128) 50%) right;
+    background-size: 200%;
+    transition: .5s ease-out;
+    cursor: pointer;
+}
+
+.hil1:hover {
+    background-position: left;
+}
+
+.hil3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:60%;
+    height: 120px;
+}
+
+.footering5 {
+    width: 100%;
+    height: 890px;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+
+.footering6 {
+    width: 97%;
+    height: 730px;
+    background: url(over.jpg) no-repeat center  / cover;
+}
+
+.footerover {
+    width: 90%;
+    height: 300px;
+    background:white;
+}
+
+.item20 {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    height: 700px;
+}
+.item21 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 25%;
+    font-size: 25px;
+    height: 90px;
+    font-family: sans-serif;
+}
+
+.item23 hr {
+    position: relative;
+    top:-10px;
+    right: 1px;
+    left:105px;
+    width: 160px;
+}
+
+.item24 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 57%;
+    height: 45px;
+    font-family: sans-serif;
+    font-size: 25px;
+}
+
+.item25 {
+    background: white;
+    color:black;
+    background: linear-gradient(to left, rgb(255, 255, 255) 50%, rgb(128, 128, 128) 50%) right;
+    background-size: 200%;
+    transition: .5s ease-out;
+    cursor: pointer;
+}
+.item25:hover {
+    background-position: left;
+}
+.item26 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 33%;
+    height:130px;
+}
+
+
+.video-container {
+    width: 100%;
+    max-width: 1850px;
+    overflow: hidden;
+    position: relative;
+    left: -3px;
+    display: inline-block;
+    max-height: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    height: 880px;
+}
+
+.hublot1 {
+    width: 100%;
+    height: 300vh;
+    background:rgba(0, 0, 0, 0.914);
+}
+
+
+.hublot2 {
+    width: 100%;
+    height: 150px;
+}
+
+.hublot3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:white;
+    font-family: sans-serif;
+    width: 39%;
+    height: 170px;  
+    font-size: 40px;
+}
+
+.hublot4 {
+    width: 98%;
+    height: 385px;
+    display: flex;
+    justify-content: center;
+    gap:8rem;
+}
+
+.hublot5 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hublot6 {
+    width: 350px;
+    height: 380px;
+    background: url(indiving1.jpg) no-repeat center / cover;
+}
+
+.hublot7 {
+    width: 350px;
+    height: 380px;
+    background: url(indiving2.jpg) no-repeat center / cover;
+}
+
+.hublot8 {
+    width: 350px;
+    height: 380px;
+    background: url(indiving3.jpg) no-repeat center / cover;
+}
+
+.inhubloting8 {
+    width: 95%;
+    height: 80px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    color:white;
+    font-size: 34px;
+}
+
+.hublot9 {
+    width: 98%;
+    height: 650px;
+}
+
+.hublot10 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hublot11 {
+    width: 98%;
+    height: 80px;;
+    display: flex;
+    justify-content: center;
+    gap:8rem;
+}
+
+.hublot12 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hublot13 {
+    width: 350px;
+    height: 90px;
+    display: flex;
+    font-family: sans-serif;
+    color:white;
+    font-size: 20px;
+}
+
+.hublot14 {
+    width: 350px;
+    height: 50px;
+    display: flex;
+    color:white;
+    font-size: 20px;
+    font-family: sans-serif;
+}
+
+.hublot15 {
+    width: 350px;
+    height: 60px;
+    display: flex;
+    justify-content:flex-start;
+    align-items: center;
+}
+
+.hublot16 {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap:0.3rem;
+    font-family: sans-serif;
+    color:white;
+}
+.cubic {
+    width: 50px;
+    height:50px;
+    border:1px solid grey;
+    border-radius: 30px;
+    background: url(hublot.background.png) no-repeat center / contain;
+}
+
+
+.hublot17 {
+    width: 90%;
+    height: 620px;
+    display: flex;
+    justify-content: center;
+    gap:8rem;
+}
+
+.hublot18 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hublot19 {
+    width: 350px;
+    height: 500px;
+}
+
+.hublot20 {
+    width: 350px;
+    height: 565px;
+}
+
+.hublot21 {
+    width: 350px;
+    height: 200px;
+    color:white;
+    font-size: 20px;
+}
+
+.hublot21 b {
+    text-decoration: underline;
+}
+.inhubloting19 {
+    width: 100%;
+    height: 210px;
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    font-family: sans-serif;
+    color:white;
+}
+
+.inhubloting119 {
+    width: 100%;
+    height: 290px;
+    display: flex;
+    justify-content: center;
+    color:white;
+    font-family: sans-serif;
+    font-size: 18px;;
+}
+
+.inhublot221 {
+    width: 100%;
+    height: 125px;
+    color:white;
+    font-size: 20px;
+    font-family: sans-serif;
+}
+
+.inhubloting222 {
+    width: 100%;
+    height: 440px;
+    color:white;
+    font-family: sans-serif;
+    font-size: 17px;
+}
+
+.indiving11 {
+    width:  86%;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    gap:24rem;
+    color:white;
+}
+
+.indiving12 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.li1 {
+  position: relative;
+  cursor: pointer;
+  font-family: sans-serif;
+}
+.li1:before {
+    content: "";
+position: absolute;
+bottom: -3px;
+left:0;
+height: 1px;
+width: 100%;
+transition: 0.3s;
+border-radius: 25px;
+transform: scaleX(0);
+background:white;
+height:2px;
+}
+
+.li1:hover:before {
+    transform: scaleX(1);
+}
+
+.li2 {
+    position: relative;
+    cursor: pointer;
+    font-family: sans-serif;
+}
+
+.li2:before {
+    content: "";
+    position: absolute;
+    bottom: -3px;
+    left:0;
+    height: 1px;
+    width: 100%;
+    transition: 0.3s;
+    border-radius: 25px;
+    transform: scaleX(0);
+    background:white;
+    height:2px;
+}
+
+.li2:hover:before {
+    transform: scaleX(1);
+}
+
+.li3:hover:before {
+    transform: scaleX(1);
+}
+
+
+.li3 {
+    position: relative;
+    cursor: pointer;
+    font-family: sans-serif;
+}
+
+.li3:before {
+    content: "";
+    position: absolute;
+    bottom: -3px;
+    left:0;
+    height: 1px;
+    width: 100%;
+    transition: 0.3s;
+    border-radius: 25px;
+    transform: scaleX(0);
+    background:white;
+    height:2px;
+}
+
+.hub1 {
+    width: 100%;
+    height:400px;
+    background: grey;
+}
+
+.hub2 {
+    display: flex;
+    justify-content: center;
+    align-items:end;
+    height:500px;
+}
+
+.hub {
+    width: 50%;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hub3 {
+    width: 85%;
+    height: 280px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    row-gap: 4px;
+}
+
+.hub5 {
+    font-size: 50px;
+    font-family: sans-serif;
+    color:white;
+}
+
+.hub6 {
+    font-size:  20px;
+    font-family:sans-serif;
+    color:white;
+}
+
+.hub9 {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    height: 90px;
+}
+
+.hub8 {
+    border-color:black;
+    background: white;
+    color:black;
+    font-size: 20px;
+}
+
+.hub12 {
+    width: 100%;
+    height: 400px;
+}
+
+.hub13 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hub14 {
+    width: 100%;
+    height: 120px;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hub15 {
+    width: 120px;
+    height: 80px;
+    background: url(hublot.png) no-repeat center / cover;
+}
+
+.hub16 {
+    width:100%;
+    height: 90px;
+    color:grey;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap:2rem;
+    font-size:10px;
+    font-family: sans-serif;
+}
+
+.liderh13 {
+    width: 100%;
+    height: 470px;
+    background: black;
+}
+
+.hub17 {
+    width: 90%;
+    height:  50px;
+    color:white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:6rem;
+    font-family: sans-serif;
+    font-size: 11px;
+}
+
+.hub18 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hub19 {
+    width: 30%;
+    height: 60px;
+    color:white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:0.9rem;
+    font-family: sans-serif;
+    font-size: 12px;
+}
+
+.hub20 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.LM3 {
+    width: 70%;
+    height: 40px;
+    color:white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    gap:3rem;
+}
+
+.lm4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.lm5 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.lm6 {
+    width: 60%;
+    height: 20px;
+    color:white;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   font-family: 'Courier New', Courier, monospace;
+   font-style: italic;    
+}
